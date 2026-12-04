@@ -2,7 +2,27 @@
   <img src="android/icon_256.png" alt="SpaghettiKart for Android" width="160">
 </p>
 
-# SpaghettiKart — Android
+<h1 align="center">SpaghettiKart — Android</h1>
+
+<p align="center">
+  <b>The Mario Kart 64 PC port running natively on Android - with touch buttons, full controller support and RetroArch shaders.</b>
+</p>
+
+<p align="center">
+  <a href="https://github.com/almost-drowned-rat/SpaghettiKart-Android/releases/latest"><img alt="Latest release" src="https://img.shields.io/github/v/release/almost-drowned-rat/SpaghettiKart-Android?label=release"></a>
+  <img alt="Android" src="https://img.shields.io/badge/platform-Android-3DDC84">
+</p>
+
+<p align="center">
+  <a href="#highlights">Highlights</a> ·
+  <a href="#play-in-three-steps">Play in three steps</a> ·
+  <a href="#install">Install</a> ·
+  <a href="#menu">Menu</a> ·
+  <a href="#shaders">Shaders</a> ·
+  <a href="#known-issues">Known issues</a> ·
+  <a href="#building">Building</a> ·
+  <a href="#credits">Credits</a>
+</p>
 
 The Android version of [SpaghettiKart](https://github.com/HarbourMasters/SpaghettiKart), the Mario Kart 64 PC
 port: the game running natively on Android with touch buttons, full controller support and RetroArch shaders.
@@ -16,6 +36,28 @@ Android port. The main project's README is kept as [README-UPSTREAM.md](README-U
 > ⚠️ **No game files.** The app contains only this project's code. You need your own legally obtained ROM of
 > **Mario Kart 64 (USA)**, sha1 `579c48e211ae952530ffc8738709f078d5dd215e`.
 
+> **AI disclosure:** the changes in this Android version were made with AI assistance (Claude Code) - see
+> [AI assistance](#ai-assistance).
+
+## Highlights
+
+| | | |
+|---|---|---|
+| 🎮 | **Controller and touch** | - controllers work out of the box<br>- built-in handheld controls or a Bluetooth / USB pad<br>- touch buttons in the N64 layout, sent to the game as a controller<br>- remapped like any pad<br>- **Automatic** hides them while a controller is used, a touch brings them back<br>- touch buttons moved, resized and switched one by one |
+| 📋 | **One menu for everything** | - **Back** opens it over the game<br>- the game's settings and the Android ones together<br>- sections on the left, settings as cards on the right<br>- controller or touch<br>- the game stands still while it is open |
+| 🏁 | **Gameplay** | - Enhancements<br>- Rulesets<br>- Cheats<br>- Freecam |
+| 🖥️ | **Widescreen races** | - the race in 16:9 by default<br>- a wider view, not stretched<br>- title and menu screens keep their 4:3 borders<br>- 4:3 in the race too with *Force aspect ratio* |
+| 📺 | **RetroArch shaders** | - librashader<br>- import any slang shader pack (.zip)<br>- presets by folder, parameters kept per preset<br>- **Shader resolution**: Full, Original (240 lines) or 2x<br>- the game's menu stays readable |
+| 🖼️ | **Graphics** | - picture, frame rate and quality<br>- the game's own Internal Resolution<br>- FPS readout |
+| 🧩 | **Mods, saves and tools** | - mods manager<br>- saves manager<br>- the Developer section |
+| 💾 | **Easy setup and updates** | - the game files are made from your ROM once, on the device<br>- updates install over the previous version<br>- saves are kept<br>- automatic through Obtainium<br>- its own app ID, next to other SpaghettiKart apps |
+
+## Play in three steps
+
+1. **Download** the `.apk` from the [latest release](https://github.com/almost-drowned-rat/SpaghettiKart-Android/releases/latest) and install it.
+2. **Start SpaghettiKart** and pick your own ROM of Mario Kart 64 (USA) - it is checked and the game files (`mk64.o2r`) are extracted from it once.
+3. **Play** - **Back** opens the menu.
+
 ## Install
 
 1. Download the `.apk` from the [Releases](../../releases) page and open it on the device (allow installing apps
@@ -26,8 +68,12 @@ Android port. The main project's README is kept as [README-UPSTREAM.md](README-U
 Updates install over the previous version and keep your saves. To get them automatically, add this repository to
 [Obtainium](https://github.com/ImranR98/Obtainium) (`https://github.com/almost-drowned-rat/SpaghettiKart-Android`).
 
-Needs Android 7.0 or newer (arm64 or 32-bit arm); RetroArch shaders need a 64-bit device with Android 10 or newer
-and Vulkan. App ID `io.github.almostdrownedrat.spaghettikart` — it installs next to other SpaghettiKart apps.
+| | |
+|---|---|
+| System | Android 7.0 or newer, arm64 or 32-bit arm |
+| RetroArch shaders | a 64-bit device with Android 10 or newer and Vulkan |
+| Game | your own ROM of Mario Kart 64 (USA) |
+| App ID | `io.github.almostdrownedrat.spaghettikart` — it installs next to other SpaghettiKart apps |
 
 ## Controls
 
